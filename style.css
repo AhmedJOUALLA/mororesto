@@ -1,0 +1,135 @@
+.navbar-logo {
+  color: #fff;
+  font-family: "Playfair Display", serif;
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 36px;
+  letter-spacing: 0.5px;
+  text-decoration: none;
+}
+.navbar .nav-link {
+  color: rgba(255, 255, 255, 0.7);
+  transition: color 0.3s ease;
+}
+
+.navbar .nav-link:hover {
+  color: rgb(205, 164, 94);
+}
+
+.btn-reserver{
+  border: 2px solid rgb(205, 164, 94);
+  border-radius: 50px;
+  padding: 6px 20px;
+  color: rgba(255, 255, 255, 0.7);
+  text-transform: uppercase;
+  font-size: 14px;
+  background: transparent;
+  transition: 0.3s;
+  text-decoration: none;
+  
+}
+.btn-reserver:hover {
+  color: white;
+  background-color: rgb(205, 164, 94);
+}
+
+.home {
+  background-image: url("images/backrestaurant.jpeg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 80vh; 
+  display: flex;
+}
+body {
+  font-family: "Raleway", sans-serif;
+  background: #fff;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #b8b8b8;
+}
+
+.site-heading{
+  font-family: "Playfair Display", serif;
+  color: white;
+  font-size: 80px;
+  text-align: center;
+  margin: 0px 0px 16px;
+}
+
+.site-subheading {
+  color: #FFFFFFB3;
+  font-size: 20px;
+  margin: 0px 0px 45px;
+
+}
+.about {
+  font-family: "Raleway", sans-serif;
+  color:#B8B9B8 ; 
+}
+
+.btn.btn-secondary {
+  background-color: white;
+  color: gray;
+  border: 1px solid gray;
+  border-radius: 8px;
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+.btn.btn-secondary:hover {
+  background-color: #212529;
+  color: white;
+  
+}
+#section-about {
+  padding: 8em 0;
+}
+
+#section-about .img {
+  margin-left: 30px;
+}
+.site-sub-title {
+  letter-spacing: 7px;
+}
+
+.site-primary-title {
+  font-family: "Playfair Display", serif;
+  color: black;
+  margin-bottom: 30px;
+}
+
+.menu ,h2 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.menu-img {
+  width: 100%;
+  height: 160px;
+  object-fit: contain;  
+}
+
+@media (max-width: 768px) {
+  .menu-img {
+    height: 140px;
+  }
+}
+
+.card {
+  height: 100%;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+.card-body {
+   min-height: 80px;
+   padding: 0.75rem;
+}
+
+.price {
+  font-weight: bold;
+  color:  rgb(205, 164, 94);
+}

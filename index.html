@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <title>Moro Resto</title>
+  <link rel="stylesheet" href="bootstrap.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+
+<body>
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+      <div class="container">
+        <a class="navbar-logo" href="#">Moro Resto</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown"
+          aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNavDropdown">
+          <ul class="navbar-nav mx-auto">
+            <li class="nav-item">
+              <a class="nav-link active px-3" aria-current="page" href="#section-home">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active px-3" href="#section-about">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active px-3" href="#section-menu">Menu</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active px-3" href="#section-contact">Contact</a>
+            </li>
+          </ul>
+
+          <a class="btn-reserver d-none d-xl-block" href="#section-reserver">Réservation</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="home" id="section-home">
+      <div class="container h-100">
+        <div class="row h-100 align-items-center justify-content-center text-center">
+          <div class="col-12">
+            <h1 class="site-heading mb-3">Welcome To Moro</h1>
+            <h2 class="site-subheading mb-5">
+              Venez bien manger avec nos plats délicieux et sains.
+            </h2>
+            <a href="#section-menu" class="btn btn-outline-light btn-lg">Our Menu</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="about" id="section-about">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-5 site-animate mb-5 fadeInUp site-animated">
+            <h5 class="site-sub-title">OUR STORY</h5>
+            <h3 class="site-primary-title display-5">Welcome</h3>
+            <p>
+              Nous croyons que chaque repas est une expérience. À travers des
+              ingrédients frais, des épices authentiques et un savoir-faire
+              traditionnel, nous vous invitons à découvrir la richesse de la
+              cuisine marocaine.
+            </p>
+            <p class="mb-4">
+              Plus que des plats, nous partageons avec vous des moments de
+              convivialité et de saveurs inoubliables.
+            </p>
+            <a class="btn btn-secondary btn-lg" href="#">Learn More About Us</a>
+          </div>
+          <div class="col-md-6 site-animate img fadeInRight site-animated" data-animate-effect="fadeInRight">
+            <img class="img-fluid" src="images/aboutx.jpg" class="img-thumbnail" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="menu" id="section-menu">
+      <div class="container">
+        <div class="row">
+          <h2 class="site-primary-title display-5">Restaurant Menu</h2>
+          <div class="row justify-content-center">
+            <div class="col-md-7">
+              <p>
+                Découvre un monde de saveurs où chaque plat est préparé pour
+                ravir tes papilles. Frais, délicieux, inoubliable.
+              </p>
+            </div>
+          </div>
+
+          <div class="row g-4 justify-content-center">
+
+            <div class="col-md-4">
+              <div class="card">
+                <img src="images/tajinekhlii.webp" class="card-img-top menu-img" />
+                <div class="card-body d-flex flex-column">
+                  <h5 class="card-title mb-2">Tajine de khlii</h5>
+                  <h6 class="price mt-auto">40 Dhs</h6>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div class="card">
+                <img src="images/couscous.webp" class="card-img-top menu-img" />
+                <div class="card-body d-flex flex-column">
+                  <h5 class="card-title">Couscous</h5>
+                  <h6 class="price mt-auto">80 Dhs</h6>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div class="card">
+                <img src="images/burger.webp" class="card-img-top menu-img" />
+                <div class="card-body d-flex flex-column">
+                  <h5 class="card-title">Burger</h5>
+                  <h6 class="price mt-auto">105 Dhs</h6>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="card">
+                <img src="images/saladefruits.webp" class="card-img-top menu-img" />
+                <div class="card-body d-flex flex-column">
+                  <h5 class="card-title">Salade de fruits de mer</h5>
+                  <h6 class="price mt-auto">95 Dhs</h6>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div class="card">
+                <img src="images/saladecesar.webp" class="card-img-top menu-img" />
+                <div class="card-body d-flex flex-column">
+                  <h5 class="card-title">Salade César</h5>
+                  <h6 class="price mt-auto">80 Dhs</h6>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div class="card">
+                <img src="images/nutella.webp" class="card-img-top menu-img" />
+                <div class="card-body d-flex flex-column">
+                  <h5 class="card-title">Crêpe au Nutella</h5>
+                  <h6 class="price mt-auto">95 Dhs</h6>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div class="card">
+                <img src="images/the.webp" class="card-img-top menu-img" />
+                <div class="card-body d-flex flex-column">
+                  <h5 class="card-title">Thé à la menthe</h5>
+                  <h6 class="price mt-auto">25 Dhs</h6>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div class="card">
+                <img src="images/orange.webp" class="card-img-top menu-img" />
+                <div class="card-body d-flex flex-column">
+                  <h5 class="card-title">Orange</h5>
+                  <h6 class="price mt-auto">30 Dhs</h6>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div class="card">
+                <img src="images/espresso.webp" class="card-img-top menu-img" />
+                <div class="card-body d-flex flex-column">
+                  <h5 class="card-title">Espresso</h5>
+                  <h6 class="price mt-auto">25 Dhs</h6>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div class="card">
+                <img src="images/eau.webp" class="card-img-top menu-img" />
+                <div class="card-body d-flex flex-column">
+                  <h5 class="card-title">Eau plate 75c</h5>
+                  <h6 class="price mt-auto">30 Dhs</h6>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div class="card">
+                <img src="images/redbull.webp" class="card-img-top menu-img" />
+                <div class="card-body d-flex flex-column">
+                  <h5 class="card-title">Red Bull</h5>
+                  <h6 class="price mt-auto">40 Dhs</h6>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div class="card">
+                <img src="images/sodas.webp" class="card-img-top menu-img" />
+                <div class="card-body d-flex flex-column">
+                  <h5 class="card-title">Sodas</h5>
+                  <h6 class="price mt-auto">95 Dhs</h6>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="py-5" id="section-reserver">
+      <div class="container">
+        <h2 class="site-primary-title display-5">Réservez votre table</h2>
+        <form>
+          <div class="row g-3">
+            <div class="col-md-6">
+              <input type="text" class="form-control" placeholder="Votre Nom" />
+            </div>
+            <div class="col-md-6">
+              <input type="email" class="form-control" placeholder="Votre Email" />
+            </div>
+            <div class="col-md-6">
+              <input type="text" class="form-control" placeholder="Votre téléphone" />
+            </div>
+            <div class="col-md-6">
+              <input type="number" class="form-control" placeholder="Nombre de personnes" />
+            </div>
+            <div class="col-md-6">
+              <input type="date" class="form-control" />
+            </div>
+            <div class="col-md-6">
+              <input type="time" class="form-control" placeholder="Votre Nom" />
+            </div>
+            <div class="mb-3">
+              <textarea class="form-control" rows="5" placeholder="Message"></textarea>
+            </div>
+            <div class="col-12 text-center">
+              <button type="submit" class="btn btn-secondary btn-lg" href="#">
+                Réserver
+              </button>
+            </div>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <section class="contact" id="section-contact">
+      <div class="container">
+        <h2 class="site-primary-title display-5">Contact Us</h2>
+        <form>
+          <div class="row mb-3">
+            <div class="col-md-6">
+              <input type="text" class="form-control" placeholder="Votre nom" />
+            </div>
+            <div class="col-md-6">
+              <input type="email" class="form-control" placeholder="Votre Email" />
+            </div>
+          </div>
+
+          <div class="mb-3">
+            <textarea class="form-control" rows="5" placeholder="Message"></textarea>
+          </div>
+
+          <div class="col-12 text-center">
+            <button type="submit" class="btn btn-secondary btn-lg" href="#">
+              Envoyer
+            </button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="bg-dark text-light py-4">
+    <div class="container text-center">
+      <p class="mb-0">© Copyright <em>Moro Resto</em> All Rights Reserved</p>
+    </div>
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
